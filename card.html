@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>个人简介卡片</title>
+  <style>
+    /* 全局样式重置 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* 让卡片在页面居中 */
+    body {
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* 卡片主体 */
+    .card {
+      background-color: white;
+      width: 350px;
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    /* 头像 */
+    .avatar {
+      width: 100px;
+      height: 100px;
+      background-color: #ddd;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      background-image: url(./RC.jpg);
+      /* 你可以换成自己图片：background-image: url(xxx.jpg) */
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* 名字 */
+    .name {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    /* 职业 */
+    .job {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    /* 介绍 */
+    .desc {
+      font-size: 16px;
+      color: #777;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    /* 按钮 */
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #409eff;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    /* 头像样式 */
+    .avatar{
+      border: 3px solid white;
+    }
+    /* 按钮交互 */
+    .btn:hover {
+      background-color: #337ecc;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="avatar"></div>
+  <div class="name">JINGHONG</div>
+  <div class="job">前端初学者</div>
+  <div class="desc">
+    正在学习 HTML + CSS，
+    每天坚持写代码，持续进步。
+  </div>
+  <a href=" " class="btn">查看主页</a >
+  <a href=" " class="btn">关注</a >
+  <a href=" " class="btn">私信</a >
+</div>
+
+</body>
+</html>
